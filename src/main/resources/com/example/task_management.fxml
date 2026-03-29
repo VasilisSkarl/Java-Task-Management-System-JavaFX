@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.TaskManagementController">
+    <children>
+        <!-- Πίνακας προβολής έργων -->
+        <TableView fx:id="projectTable">
+            <columns>
+                <TableColumn fx:id="nameColumn" text="Project Name"/>
+                <TableColumn fx:id="descriptionColumn" text="Description"/>
+                <TableColumn fx:id="startDateColumn" text="Start Date"/>
+                <TableColumn fx:id="endDateColumn" text="End Date"/>
+            </columns>
+        </TableView>
+        <!-- Κουμπί για προσθήκη νέου έργου -->
+        <Button text="Add Project" onAction="#addProject"/>
+        <!-- Κουμπί για εξαγωγή σε αρχείο Excel -->
+        <Button text="Export" onAction="#exportProjectsToExcel"/>
+        <!-- Κουμπί για επιστροφή στην κύρια οθόνη -->
+        <Button text="Back to Main" onAction="#backToMain"/>
+    </children>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+</VBox>
